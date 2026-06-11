@@ -1,0 +1,24 @@
+# DLL (외부 라이브러리)
+*.dll
+
+# 빌드 결과물
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# 로그
+*.log
+*.csv
+
+# 설정 (로컬 환경 의존)
+*.json
+
+# 바로가기
+*.lnk
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
